@@ -164,6 +164,12 @@ Affiche :
 
     permissions
 
+## 🌐 Plus de contenus
+
+Guides, tests produits et actualités Home Assistant sur ma vitrine : [Forum Domotique – vitrine de XAV59213](https://xav59213.github.io/forumdomotique/)
+
+Fiche du projet sur la vitrine : [Failover Pi – bascule automatique entre Freebox et 4G](https://xav59213.github.io/forumdomotique/sujets/497-failover-pi-systeme-de-bascule-automatique-entre-freebox-4g/messages.html)
+
 📎 Licence
 
 Projet personnel — utilisation libre.
